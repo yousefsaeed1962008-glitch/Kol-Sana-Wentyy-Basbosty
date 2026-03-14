@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ذكرياتنا ❤️</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#fff;
+display:flex;
+flex-direction:column;
+align-items:center;
+overflow-x:hidden;
+}
+.login-screen{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+height:100vh;
+width:100%;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a6c1ee);
+color:white;
+}
+.login-screen input{
+padding:10px;
+border-radius:15px;
+border:none;
+margin:10px;
+width:220px;
+text-align:center;
+}
+.login-screen button{
+padding:10px 20px;
+border:none;
+border-radius:15px;
+background:#ff2d95;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+.counter{
+margin-top:15px;
+background:#fff0f6;
+color:#ff2d95;
+padding:12px 20px;
+border-radius:20px;
+font-weight:bold;
+text-align:center;
+}
+h1{
+color:#ff2d95;
+margin-top:20px;
+}
+.slider{
+width:90%;
+max-width:400px;
+margin:20px auto;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+.slider img, .slider video{
+width:100%;
+display:block;
+}
+.photosText{
+color:#ff2d95;
+background:rgba(255,255,255,0.9);
+padding:12px;
+border-radius:15px;
+width:90%;
+max-width:400px;
+text-align:center;
+margin-bottom:15px;
+}
+.message{
+color:#ff2d95;
+font-size:16px;
+line-height:1.8;
+text-align:center;
+width:90%;
+max-width:400px;
+background:#fff0f6;
+padding:15px;
+border-radius:15px;
+margin-top:20px;
+white-space:pre-wrap;
+}
+.finalButton{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+border-radius:15px;
+background:#ff2d95;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+.fadeText{
+opacity:0;
+transition:1s;
+margin:5px;
+}
+.fadeText.show{
+opacity:1;
+}
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:floatHeart 4s linear forwards;
+}
+@keyframes floatHeart{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-100vh);opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<!-- شاشة الدخول -->
+<div class="login-screen" id="loginScreen">
+<h2>اكتبي تاريخ مميز بالنسبالنا يا بسبوسة قلبي ❤️</h2>
+<input type="password" id="passwordInput" placeholder="كلمة السر">
+<button onclick="checkPassword()">ادخلي</button>
+</div>
+
+<!-- المحتوى الرئيسي -->
+<div id="mainContent" style="display:none;flex-direction:column;align-items:center;">
+<h1>ذكرياتنا ❤️</h1>
+
+<div class="counter">
+💞 بقالنا مع بعض: <span id="loveTime"></span>
+</div>
+
+<div class="slider">
+<img id="slide" src="1.jpg">
+</div>
+<p class="photosText">💖كل صورة من دول كانت بتثبتلي ان معايا اجمل بنوته في الدنيا💖</p>
+
+<div class="slider">
+<video controls autoplay muted loop>
+<source src="video1.mp4" type="video/mp4">
+</video>
+</div>
+<p class="photosText">♥️لما انت بتبقي فرحانه انا بكون فرحان ولله♥️</p>
+
+<div class="slider">
+<video controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+</div>
+<p class="photosText">✨بحبك و بموت فيكي✨</p>
+
+<!-- رسالة الحب -->
+<div class="message">
+كل سنة ونت طيبة يا بسبوسة قلبي كل عيد وحنا سوا كل عيد ونت العيد بتاعي كل عيد ونت شيموئتي عايز اقولك اني بحبك اوي و بموت فيكي و اكتشفت لما حبيتك اوي ان لما بتحب حد بجد هتبطل تنبهر بجمال اي شخص مهما كان حلو قد اي و ان عمري ما هعرف اشوف حد احلي منك و دايما عيني و قلبي شايفينك انت و بس ❤️ و وجودك لوحدو كفاية يخليني احس اني تمام و ربنا عالم قد ايه بحبك و قد ايه هتفضلي انت الاختيار اللي قلبي مرتاحله من غير تفكير 🫶🏻♥️ مهما اتخانقنا و شدينا علي حجات تافهه او مش تافهه بي ايدينا او مش بي ايدينا انا هفضل بحبك ممكن اكون بتبارد شوية و بتدايق و عارف ان ده بيدايقق بس ولله يا بسبوسة قلبي ما عندي احب منك علي قلبي ارخم عليه و حتي ونا مدايق منو بحبو انا بغير عليكي اوي اوي اوي اوي اوي فوق ما تتخيلي و بخاف عليكي من هنا للصبح دماغي مبتهداش تفكير حتي وحنا نايمين الواحد مستقبلو مبقاش شغل و تعليم و سعي لعيشة كويسة بس الواحد من ساعه ما عرفك ونت دخلتي شقلبتي الدنيا و دخلتي بالعافية وسطيهم و بقي مستقبلي تعليمي و شغلي ونت و دنيتك كلها ❤️ ساعات دماغي بتجيب و تودي كتير احنا هنفضل مع بعض ولا مفيش حاجه من دي هتحصل و ده لعب عيال و هتيجي خناقه تفرقنا او زعل يبعدنا او موقف يخلينا نتقفل من بعض أو نكون بياعين زي معظم الدنيا الحوالينا البيضمنو بعض فا بتخلص ايذا كان انا او انت دي طبيعة انسان بس انا واثق ان احنا مش كدا و بكدب كل الكلام ده ❤️ مش رسالة مليون سطر هيعبرو عن اللي جوايا و اني عايزك فعلاً و مدي حبي ليكي ولله بس بجد انا مبحبش الكلام قد ما بحب الفعل ونا هفعلك ده معني اني اتعلم و اشتغل و اتعب علشان مفرطش فيكي عيونك دول و الحاجه الحلوة فعلاً لازم يتعب علشانها ونت الحاجه الحلوة اللي في عيني 👀 أخيراً كل سنة ونت طيبية يا قلب كل سنه ونت معايا و مش اخر عيد و اخر سنه احنا لسه بنقول يا هادي و كل سنه ونت دلوعتي ❤️ كل سنه ونت بسبوستي ❤️ كل سنه ونت شيموئتي ❤️ كل سنه ونت روحي و قلبي ❤️ و بس كدا بحبك اوي و بموت فيكي ♥️✨
+</div>
+
+<!-- زر تشغيل الصوت الوحيد -->
+<audio id="firstSound" src="first_sound.mp3"></audio>
+<button class="finalButton" onclick="document.getElementById('firstSound').play()">تشغيل الموسيقى 💖</button>
+
+<script>
+function checkPassword(){
+let input=document.getElementById("passwordInput").value;
+if(input==="1962025"){
+document.getElementById("loginScreen").style.display="none";
+document.getElementById("mainContent").style.display="flex";
+startSlider();
+startHearts();
+calculateLoveTime();
+}else{
+alert("كلمة السر غلط");
+}
+}
+
+let slides=["1.jpg","2.jpg","3.jpg","4.jpg","5.jpg","6.jpg","7.jpg","8.jpg","9.jpg","10.jpg","11.jpg","12.jpg","13.jpg","14.jpg","15.jpg","16.jpg"];
+let index=0;
+function startSlider(){
+setInterval(()=>{
+index++;
+if(index>=slides.length) index=0;
+document.getElementById("slide").src=slides[index];
+},3000);
+}
+
+function startHearts(){
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),4000);
+},500);
+}
+
+function calculateLoveTime(){
+let startDate=new Date("2025-06-19T00:00:00");
+setInterval(()=>{
+let now=new Date();
+let diff=now-startDate;
+let days=Math.floor(diff/(1000*60*60*24));
+let hours=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+let minutes=Math.floor((diff%(1000*60*60))/(1000*60));
+let seconds=Math.floor((diff%(1000*60))/1000);
+document.getElementById("loveTime").innerHTML=
+days+" يوم "+hours+" ساعة "+minutes+" دقيقة "+seconds+" ثانية";
+},1000);
+}
+</script>
+</body>
+</html>
